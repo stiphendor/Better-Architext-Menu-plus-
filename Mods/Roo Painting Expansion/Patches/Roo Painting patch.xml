@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-  <Operation Class="PatchOperationSequence">
-    <operations>
 
   <!-- DECORATION -->
 
@@ -39,5 +37,5 @@
                         <designationCategory>Ferny_Arts</designationCategory>
                     </value>
                 </Operation>
-
+  
 </Patch>
