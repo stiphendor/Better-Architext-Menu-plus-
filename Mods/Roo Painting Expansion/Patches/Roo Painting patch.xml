@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+  <!-- DECORATION -->
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RBPPaintingProps"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Arts</designationCategory>
+                    </value>
+                </Operation>
+
+                 <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RBPPaintSpills"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Arts</designationCategory>
+                    </value>
+                </Operation>
+
+                 <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RBPPaintMat"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Arts</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RBPPaintTins"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Arts</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RBPCanvases"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Arts</designationCategory>
+                    </value>
+                </Operation>
+
+</Patch>

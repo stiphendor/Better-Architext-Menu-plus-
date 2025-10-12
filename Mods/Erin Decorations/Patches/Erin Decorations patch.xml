@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>   
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ED_Doormat"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Rugs</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ED_SmallPlant"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ED_Paper"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ED_Papers"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ED_Book"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ED_PileofBooks"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ED_Clock"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Clocks</designationCategory>
+                    </value>
+                </Operation>
+
+
+</Patch>

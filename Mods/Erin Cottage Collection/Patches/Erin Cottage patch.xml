@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="CCot_SmallBookshelf"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCot_CottageDresser"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCot_CottageEndTable"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_BucketPlantPot"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationRemove">
+                    <xpath>Defs/ThingDef[defName="CCol_PottedPlantA" or defName="CCol_PottedPlantB" or defName="CCol_PottedPlantC" or defName="CCol_PottedPlantD"]/designatorDropdown</xpath>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_PottedPlantA"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_PottedPlantB"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_PottedPlantC"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_PottedPlantD"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_Grinder"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Props_Food</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_TeaSet"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Props_Food</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="CCol_WheelBarrow"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Garden</designationCategory>
+                    </value>
+                </Operation>
+
+</Patch>

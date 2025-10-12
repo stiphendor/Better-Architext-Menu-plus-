@@ -1,0 +1,341 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+ 
+    <!-- SUB CATEGORIES STRUCTURES -->
+	<DesignationCategoryDef>
+		<defName>Ferny_Fence</defName>
+		<label>Fences</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Structure</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+
+
+
+
+
+    <!-- SUB CATEGORIES FURNITURES-->
+	<DesignationCategoryDef>
+		<defName>Ferny_Dressers</defName>
+		<label>Dressers</label>
+		<order>455</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Furniture</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+
+
+
+
+
+    <!-- SUB CATEGORIES DECORATION -->
+	<DesignationCategoryDef>
+		<defName>Ferny_Garden</defName>
+		<label>Garden</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Clocks</defName>
+		<label>Clocks</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Fishing</defName>
+		<label>Fishing</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Props_Food</defName>
+		<label>Food</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Law</defName>
+		<label>Law</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Library</defName>
+		<label>Stationery</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Office</defName>
+		<label>Office</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Plants</defName>
+		<label>Plants</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Rugs</defName>
+		<label>Rugs</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Props_Arts</defName>
+		<label>Arts</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>  
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Statues</defName>
+		<label>Statues</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>  
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Workshop</defName>
+		<label>Workshop</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Decorations</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+
+
+
+
+
+    <!-- SUB CATEGORIES ENTERTAINMENT -->
+	<DesignationCategoryDef>
+		<defName>Ferny_Audio</defName>
+		<label>Music</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Hosting</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>  
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Video</defName>
+		<label>Video</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Hosting</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Sport</defName>
+		<label>Sports</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Hosting</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>  
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Bath</defName>
+		<label>Aquatic</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Hosting</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>  
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Casino</defName>
+		<label>Casino</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Hosting</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Games</defName>
+		<label>Games</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Hosting</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>  
+
+	<DesignationCategoryDef>
+		<defName>Ferny_Arts</defName>
+		<label>Arts</label>
+		<order>900</order>
+		<specialDesignatorClasses>
+		  <li>Designator_Cancel</li>
+		  <li>Designator_Deconstruct</li>
+		</specialDesignatorClasses>
+		<modExtensions>
+			<li Class="BetterArchitect.NestedCategoryExtension">
+				<parentCategory>Ferny_Hosting</parentCategory>
+			</li>
+		</modExtensions>
+	</DesignationCategoryDef>  
+
+
+
+
+</Defs>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>              
+
+      <!-- CHANGE BEDROOM NAME-->
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/DesignationCategoryDef[defName="Ferny_Bedroom"]/label</xpath>
+                    <value>
+                        <label>Bedding</label>
+                    </value>
+                </Operation>
+
+      <!-- DRESSERS -->
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="EndTable"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Dresser"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Table_Wardrobe"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+
+
+
+      <!-- PLANTS -->
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="PlantPot"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+
+
+      <!-- FENCES -->
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Fence"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Fence</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="FenceGate"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Fence</designationCategory>
+                    </value>
+                </Operation>
+
+
+      <!-- LOCATIONS-->
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="MarriageSpot" or defName="PartySpot" or defName="CaravanPackingSpot"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_ColonyLocations</designationCategory>
+                    </value>
+                </Operation>
+
+
+      <!-- VIDEO -->
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="TubeTelevision" or defName="FlatscreenTelevision"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Video</designationCategory>
+                    </value>
+                </Operation>
+
+		<Operation Class="PatchOperationAdd">
+		  <xpath>Defs/ThingDef[defName="MegascreenTelevision"]</xpath>
+		  <value>
+		    <designationCategory>Ferny_Video</designationCategory>
+		  </value>
+		</Operation>
+
+		<Operation Class="PatchOperationAdd">
+		  <xpath>Defs/ThingDef[defName="Telescope"]</xpath>
+		  <value>
+		    <designationCategory>Ferny_Video</designationCategory>
+		  </value>
+		</Operation>
+
+
+      <!-- GAMES -->
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="HorseshoesPin" or defName="HoopstoneRing" or defName="GameOfUrBoard" or defName="ChessTable"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Games</designationCategory>
+                    </value>
+                </Operation>
+
+
+      <!-- CASINO -->
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="PokerTable" or defName="BilliardsTable"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Casino</designationCategory>
+                    </value>
+                </Operation>
+
+
+</Patch>

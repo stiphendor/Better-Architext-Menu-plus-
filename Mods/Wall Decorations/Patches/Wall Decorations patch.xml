@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleaves"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavescorner"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavesinner"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternA"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternB"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternC"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternD"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavesorange"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavescornerorange"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavesinnerorange"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternAorange"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternBorange"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternCorange"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_ivyleavespatternDorange"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ucp_corkboard"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Workshop</designationCategory>
+                    </value>
+                </Operation>
+</Patch>

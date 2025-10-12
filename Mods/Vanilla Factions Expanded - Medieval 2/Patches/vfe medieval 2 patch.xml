@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>          
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VFEM2_ArcheryTarget" or defName="VFEM2_TrainingDummy"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Sport</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[@Name="HeraldicRugBase"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Rugs</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VFEM2_Palisade"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Barricades</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_Palisade"]</xpath>
+                    <value>
+                        <techLevel>Neolithic</techLevel>
+                    </value>
+                </Operation>
+
+
+</Patch>

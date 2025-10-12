@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>              
+
+    <!-- Remove Subcategorie Decoration -->
+    <!--<Operation Class="PatchOperationRemove">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_Decorations"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+  </Operation>-->
+
+    <!-- Move Childhood Category To Furniture -->
+                <Operation Class="PatchOperationReplace">
+                <xpath>Defs/DesignationCategoryDef[defName="Ferny_Childhood"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+                <value>
+                    <parentCategory>Furniture</parentCategory>
+                </value>
+                </Operation>
+
+    <!-- Move Medical Category To Furniture -->
+    		<Operation Class="PatchOperationReplace">
+        	<xpath>Defs/DesignationCategoryDef[defName="Ferny_Medical"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+		<value>
+        		<parentCategory>Furniture</parentCategory>
+		</value>
+		</Operation>
+
+    <!-- Move Mechanoids Category To Biotech -->
+                <Operation Class="PatchOperationReplace">
+                 <xpath>Defs/DesignationCategoryDef[defName="Ferny_Mechanoids"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+                <value>
+                    <parentCategory>Ferny_Biotech</parentCategory>
+                </value>
+                </Operation>
+
+
+    <!-- Move Outreach Category To Misc-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/DesignationCategoryDef[defName="Ferny_Outreach"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+        <value>
+            <parentCategory>Misc</parentCategory>
+        </value>
+    </Operation>
+
+    <!-- Move Summon Category To Misc-->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/DesignationCategoryDef[defName="Ferny_Summon"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+        <value>
+            <parentCategory>Misc</parentCategory>
+        </value>
+    </Operation>
+
+
+    <!-- Move Ideology Category To Misc -->
+		<Operation MayRequire="Ludeon.Rimworld.Ideology" Class="PatchOperationReplace">
+		<xpath>Defs/DesignationCategoryDef[defName="Ideology"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+		<value>
+			<parentCategory>Misc</parentCategory>
+		</value>
+		</Operation>
+
+
+    <!-- Move Control Category To Misc -->
+		<Operation Class="PatchOperationReplace">
+		<xpath>Defs/DesignationCategoryDef[defName="Ferny_Control"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+		<value>
+			<parentCategory>Misc</parentCategory>
+		</value>
+		</Operation>
+
+    <!-- Move MemorialCategory To Misc -->
+		<Operation Class="PatchOperationReplace">
+		<xpath>Defs/DesignationCategoryDef[defName="Ferny_Memorial"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+		<value>
+			<parentCategory>Misc</parentCategory>
+		</value>
+		</Operation>
+
+    <!-- Move Anomaly Category To Misc -->
+		<Operation MayRequire="Ludeon.Rimworld.Anomaly" Class="PatchOperationReplace">
+		<xpath>Defs/DesignationCategoryDef[defName="Anomaly"]/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory</xpath>
+		<value>
+			<parentCategory>Misc</parentCategory>
+		</value>
+    </Operation>
+
+
+</Patch>

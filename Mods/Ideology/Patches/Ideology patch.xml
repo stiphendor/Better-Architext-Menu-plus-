@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>   
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="PlantPot_Bonsai"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="StylingStation" or defName="GibbetCage" or defName="Skullspike"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ideology</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Drum" or defName="Loudspeaker"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Audio</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="LightBall"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Hosting</designationCategory>
+                    </value>
+                </Operation>
+
+</Patch>

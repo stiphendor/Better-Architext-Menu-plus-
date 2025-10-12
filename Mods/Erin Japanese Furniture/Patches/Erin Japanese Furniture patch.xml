@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>   
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Erin_Tatami1x1c" or defName="Erin_Tatami1x2c" or defName="Erin_Tatami1x3c"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Rugs</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="Erin_TorchAndon"]</xpath>
+                    <value>
+                        <techLevel>Medieval</techLevel>
+                    </value>
+                </Operation>
+
+</Patch>

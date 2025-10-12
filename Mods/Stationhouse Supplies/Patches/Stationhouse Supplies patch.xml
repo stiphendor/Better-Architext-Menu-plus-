@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Ashtray"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Cuffs"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Magni"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Recorder"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Glass"]</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Jack"]</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_IdcardsB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_IdcardsC"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_PaperpackA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_PaperpackB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_PaperB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_MonitorA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_MonitorB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_MonitorC"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Keyboard"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Reader"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_LBookA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_LBookB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_LBookC"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_FilebookA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_FilebookB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_IdcardsA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_WantedA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_WantedB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_PaperA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_Disk"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_FileA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_OpenfileA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_OpenfileB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="LO_FileB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Law</designationCategory>
+        </value>
+    </Operation>
+
+</Patch>

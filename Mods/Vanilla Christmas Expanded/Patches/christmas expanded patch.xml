@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>          
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VCE_FestiveJukebox"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Audio</designationCategory>
+                    </value>
+                </Operation>
+
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[@Name="VCE_BuildingFloorCoveringBase"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Rugs</designationCategory>
+                    </value>
+                </Operation>
+</Patch>

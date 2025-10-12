@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Arts -->
+  <Ferny_Arts.label>Arts</Ferny_Arts.label>
+  
+  <!-- EN: Music -->
+  <Ferny_Audio.label>Musique</Ferny_Audio.label>
+  
+  <!-- EN: Aquatic -->
+  <Ferny_Bath.label>Aquatique</Ferny_Bath.label>
+  
+  <!-- EN: Casino -->
+  <Ferny_Casino.label>Casino</Ferny_Casino.label>
+  
+  <!-- EN: Clocks -->
+  <Ferny_Clocks.label>Horloges</Ferny_Clocks.label>
+  
+  <!-- EN: Dressers -->
+  <Ferny_Dressers.label>Commodes</Ferny_Dressers.label>
+  
+  <!-- EN: Fences -->
+  <Ferny_Fence.label>Clôtures</Ferny_Fence.label>
+  
+  <!-- EN: Games -->
+  <Ferny_Games.label>Jeux</Ferny_Games.label>
+  
+  <!-- EN: Garden -->
+  <Ferny_Garden.label>Jardin</Ferny_Garden.label>
+  
+  <!-- EN: Law -->
+  <Ferny_Law.label>Loi</Ferny_Law.label>
+  
+  <!-- EN: Library -->
+  <Ferny_Library.label>Papeterie</Ferny_Library.label>
+  
+  <!-- EN: Office -->
+  <Ferny_Office.label>Bureau</Ferny_Office.label>
+  
+  <!-- EN: Plants -->
+  <Ferny_Plants.label>Plantes</Ferny_Plants.label>
+  
+  <!-- EN: Food -->
+  <Ferny_Props_Food.label>Nourriture</Ferny_Props_Food.label>
+  
+  <!-- EN: Rugs -->
+  <Ferny_Rugs.label>Tapis</Ferny_Rugs.label>
+  
+  <!-- EN: Sports -->
+  <Ferny_Sport.label>Sports</Ferny_Sport.label>
+  
+  <!-- EN: Statues -->
+  <Ferny_Statues.label>Statues</Ferny_Statues.label>
+  
+  <!-- EN: Video -->
+  <Ferny_Video.label>Vidéo</Ferny_Video.label>
+  
+  <!-- EN: Workshop -->
+  <Ferny_Workshop.label>Atelier</Ferny_Workshop.label>
+  
+</LanguageData>

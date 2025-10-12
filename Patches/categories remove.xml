@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+      <!-- REMOVE FILTH CATEGORY -->
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[designationCategory="Ferny_Filth"]/designationCategory</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[designationCategory="Ferny_Filth"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Ferny_Pollution</designationCategory>
+          </value>
+        </match>
+      </li>
+
+      <!-- REMOVE AUTOMATION CATEGORY -->
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[designationCategory="Ferny_Automation"]/designationCategory</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[designationCategory="Ferny_Automation"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Production</designationCategory>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/DesignationCategoryDef/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory[text()="Ferny_Automation"]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/DesignationCategoryDef/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory[text()="Ferny_Automation"]</xpath>
+          <value>
+            <parentCategory>Production</parentCategory>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationRemove">
+        <xpath>Defs/DesignationCategoryDef[defName="Ferny_Automation"]</xpath>
+      </li>
+
+      <!-- REMOVE PEOPLE CATEGORY -->
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[designationCategory="Ferny_Life" or designationCategory="Ferny_Control"]/designationCategory</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[designationCategory="Ferny_Life" or designationCategory="Ferny_Control"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Misc</designationCategory>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/DesignationCategoryDef/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory[text()="Ferny_Life"]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/DesignationCategoryDef/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory[text()="Ferny_Life"]</xpath>
+          <value>
+            <parentCategory>Misc</parentCategory>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationRemove">
+        <xpath>Defs/DesignationCategoryDef[defName="Ferny_Life"]</xpath>
+      </li>
+
+      <!-- REMOVE WORLD CATEGORY -->
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[designationCategory="Ferny_World"]/designationCategory</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[designationCategory="Ferny_World"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Misc</designationCategory>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/DesignationCategoryDef/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory[text()="Ferny_World"]</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/DesignationCategoryDef/modExtensions/li[@Class="BetterArchitect.NestedCategoryExtension"]/parentCategory[text()="Ferny_World"]</xpath>
+          <value>
+            <parentCategory>Misc</parentCategory>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationRemove">
+        <xpath>Defs/DesignationCategoryDef[defName="Ferny_World"]</xpath>
+      </li>
+
+    </operations>
+  </Operation>
+</Patch>

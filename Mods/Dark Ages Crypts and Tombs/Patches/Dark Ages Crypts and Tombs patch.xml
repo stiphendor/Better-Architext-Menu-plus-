@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>   
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[@Name="DA_StatueBase" or @Name="SepulchralStatueBase"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Statues</designationCategory>
+                    </value>
+                </Operation>
+</Patch>

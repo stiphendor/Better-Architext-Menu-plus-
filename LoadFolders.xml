@@ -1,0 +1,43 @@
+<loadFolders>
+  <v1.6>
+    <li>/</li>
+    <li>1.6</li>
+
+    <li IfModActive="mingtuwuxiang.FishingDecorative">Mods/[MUS] FishingDecorative</li>
+    <li IfModActive="mingtuwuxiang.GothicDecorative">Mods/[MUS] Gothicstyle Vampire Furniture</li>
+    <li IfModActive="tradingpost.programmerlily.com">Mods/[PL] Trading Spot</li>
+    <li IfModActive="CP.Uncle.Boris.Used.Furniture">Mods/[RH2] Uncle Boris' - Used Furniture</li>
+    <li IfModActive="XMB.AncientUrbanrUins.MO">Mods/Ancient urban ruins</li>
+    <li IfModActive="Van.DACrypts">Mods/Dark Ages Crypts and Tombs</li>
+    <li IfModActive="DSP.LUN">Mods/Diner Supplies</li>
+    <li IfModActive="zylle.Clocks">Mods/Clocks</li>
+    <li IfModActive="Erin.CottageCollection">Mods/Erin Cottage Collection</li>
+    <li IfModActive="erin.decorations">Mods/Erin Decorations</li>
+    <li IfModActive="Erin.JapaneseFurniture">Mods/Erin Japanese Furniture</li>
+    <li IfModActive="zal.FishingBoats">Mods/Fishing Boats</li>
+    <li IfModActive="Qux.geopolitical.rimworld">Mods/Geopolitical Rimworld</li>
+    <li IfModActive="adamas.hospital">Mods/Hospital</li>
+    <li IfModActive="Adamas.HospitalityCasino">Mods/Hospitality Casino</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology">Mods/Ideology</li>
+    <li IfModActive="co.uk.epicguru.meleeanimation">Mods/Melee Animation</li>
+    <li IfModActive="lunartika.OS">Mods/Office Supplies</li>
+    <li IfModActive="kcb.pottingdeco">Mods/Plant Pot Deco</li>
+    <li IfModActive="GHOST.RootsofRimworld">Mods/Roots of Rimworld</li>
+    <li IfModActive="Rooboid.Paintings.Ex">Mods/Roo Painting Expansion</li>
+    <li IfModActive="mlie.runandhide">Mods/Run and Hide</li>
+    <li IfModActive="Mlie.SomeThingsFloat">Mods/Some Things Float</li>
+    <li IfModActive="SHP.RUS">Mods/Stationhouse Supplies</li>
+    <li IfModActive="balistafreak.StandaloneHotSpring">Mods/Standalone Hot Spring</li>
+    <li IfModActive="ucp.TabletopDecorations">Mods/Tabletop Decorations</li>
+    <li IfModActive="zal.tribalinstruments">Mods/TribalInstruments (Royalty)</li>
+    <li IfModActive="VE.VanillaChristmasExpanded">Mods/Vanilla Christmas Expanded</li>
+    <li IfModActive="OskarPotocki.VFE.Classical">Mods/Vanilla Factions Expanded - Classical</li>
+    <li IfModActive="OskarPotocki.VFE.Medieval2">Mods/Vanilla Factions Expanded - Medieval 2</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Mods/Vanilla Factions Expanded - Settlers</li>
+    <li IfModActive="OskarPotocki.VFE.Tribals">Mods/Vanilla Factions Expanded - Tribals</li>
+    <li IfModActive="VanillaExpanded.VFECore">Mods/Vanilla Furniture Expanded</li>
+    <li IfModActive="VanillaExpanded.VFEArchitect">Mods/Vanilla Furniture Expanded - Architect</li>
+    <li IfModActive="MOs.Victoriandecorations">Mods/Victorian decorations</li>
+    <li IfModActive="ucp.WallDecorations">Mods/Wall Decorations</li>
+  </v1.6>
+</loadFolders>

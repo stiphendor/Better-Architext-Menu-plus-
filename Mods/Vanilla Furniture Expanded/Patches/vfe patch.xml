@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Table_RoyalEndTable"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>    
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Table_RoyalDresser"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>    
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VFE_RoyalWardrobe"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>    
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VFE_Lounger"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Garden</designationCategory>
+                    </value>
+                </Operation>     
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VFE_LongPlantPot"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Plants</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[@Name="VFE_RadioBase" or defName="Joy_Piano"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Audio</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Joy_Arcade" or @Name="VFE_ComputerBase"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Video</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Joy_RouletteTable" or defName="Joy_DartsBoard"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Casino</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Joy_PunchingBag"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Sport</designationCategory>
+                    </value>
+                </Operation>
+</Patch>

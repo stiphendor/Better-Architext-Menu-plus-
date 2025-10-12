@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>          
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VFEArch_InvisibleFence" or defName="VFEArch_ChainlinkFence" or defName="VFEArch_BrickFence" or defName="VFEArch_LowFence" or defName="VFEArch_PicketFence"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Fence</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VFEArch_HedgeWall"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Garden</designationCategory>
+                    </value>
+                </Operation>
+
+</Patch>

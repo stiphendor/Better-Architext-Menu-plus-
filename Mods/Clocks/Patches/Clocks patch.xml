@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>   
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="ZCL_CuckooClock" or defName="ZCL_GrandfatherClock" or defName="ZCL_ModernGrandfatherClock"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Clocks</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="ZCL_AlarmClock" or defName="ZCL_ElectronicAlarmClock"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Clocks</designationCategory>
+                    </value>
+                </Operation>
+</Patch>

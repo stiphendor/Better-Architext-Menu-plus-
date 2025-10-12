@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>          
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RH2_DoubleWardrobe"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RH2_LampEndTable"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RH2_ClassicFootlocker"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RH2_MilitaryCrateDresser"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Dressers</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RH2_BasketballHoop" or defName="RH2_FootballGoalpost" or defName="RH2_NERFTarget"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Sport</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RH_MusicRadio"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Audio</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="RH2_Panasonic_Television" or defName="RH2_Panasonic_LCDTelevision" or defName="RH2_Xbox360_GameConsole"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Video</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="RH2_KnifeRest_Barrier" or defName="RH2_ChainLink_Fence" or defName="RH2_CatWire_Fence"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Fence</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="RH_ChainlinkFence_Door"]</xpath>
+                    <value>
+                        <designationCategory>Ferny_Fence</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="RH2_BasketballHoop" or defName="RH2_FootballGoalpost" or defName="RH2_NERFTarget"]</xpath>
+                    <value>
+                        <techLevel>Industrial</techLevel>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="RH2_KnifeRest_Barrier" or defName="RH2_ChainLink_Fence" or defName="RH2_CatWire_Fence" or defName="RH_ChainlinkFence_Door"]</xpath>
+                    <value>
+                        <techLevel>Industrial</techLevel>
+                    </value>
+                </Operation>
+</Patch>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/DesignationCategoryDef[defName="Victoria_Decorations"]</xpath>
+                    <value>
+			    <modExtensions>
+			      <li Class="BetterArchitect.NestedCategoryExtension">
+			        <parentCategory>Ferny_Decorations</parentCategory>
+			      </li>
+			    </modExtensions>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_ChessBoard"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Games</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_BookPile"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_DocumentBox"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_TypeWriter"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_Map"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Library</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_CigarBox" or defName="VD_CigarTray" or defName="VD_TobaccoPipe"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Office</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_DialTelephone"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Office</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_SuitCase"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Office</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_FoodTrolley"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Props_Food</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_GlassCup"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Props_Food</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_IronWinePot"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Props_Food</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_JohnnieWalker"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Props_Food</designationCategory>
+                    </value>
+                </Operation>
+
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="VD_TeacupPlate"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Props_Food</designationCategory>
+                    </value>
+                </Operation>
+</Patch>

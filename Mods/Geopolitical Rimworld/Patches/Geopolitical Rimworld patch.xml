@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>   
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="Geopol_Eiffel" or defName="Geopol_Corcovado" or defName="Geopol_Liberty"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_Statues</designationCategory>
+                    </value>
+                </Operation>
+
+</Patch>

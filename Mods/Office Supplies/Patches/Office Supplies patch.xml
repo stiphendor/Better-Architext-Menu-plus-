@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Magnifier"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_LunchboxA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_LunchboxB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_BriefcaseA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_BriefcaseB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Phonograph"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Radio"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Coffeecan"]</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Deskbell"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Deskphone"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Scale"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Ribbons"]</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_MugA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_MugB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_EnvelopesA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_EnvelopesB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_NotesA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_NotesB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_NotesC"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_Clipboard"]</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_TypewriterA"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_TypewriterB"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_TypewriterC"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="OS_TypewriterD"]</xpath>
+        <value>
+            <designationCategory>Ferny_Library</designationCategory>
+        </value>
+    </Operation>
+
+</Patch>

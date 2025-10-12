@@ -1,0 +1,178 @@
+<Patch>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_vise"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_toolbox"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_workmat"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_workmatlong"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Office</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_screwdrivers"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_hammer"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_measure"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_aerosol"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_viseautopistol"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <!-- Picnic items -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_picnic2x1c"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_picnic1x2c"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_picnic1x1c"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_picnic2x2c"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_picnic4x2c"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_picnic2x4c"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_picnicdresser"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Props_Food</designationCategory>
+        </value>
+    </Operation>
+
+    <!-- Remaining workshop items -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_bullets"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_tongs"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_ballpeen"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_scraps"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_textileroll"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_blueprint"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_pencil"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_wrench"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="ucp_roboarm"]/designationCategory</xpath>
+        <value>
+            <designationCategory>Ferny_Workshop</designationCategory>
+        </value>
+    </Operation>
+</Patch>

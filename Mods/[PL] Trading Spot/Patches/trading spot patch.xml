@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>   
+
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/ThingDef[defName="TradingSpot"]/designationCategory</xpath>
+                    <value>
+                        <designationCategory>Ferny_ColonyLocations</designationCategory>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="TradingSpot"]/statBases/WorkToBuild</xpath>
+                    <value>
+                    <WorkToBuild>0</WorkToBuild>
+                    </value>
+                </Operation>
+
+</Patch>

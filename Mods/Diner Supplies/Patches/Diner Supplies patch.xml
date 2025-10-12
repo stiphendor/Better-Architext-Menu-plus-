@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>          
+
+<Operation Class="PatchOperationReplace">
+	<xpath>Defs/ThingDef[@Name="DinerThingsBase"]/designationCategory</xpath>
+	<value>
+		<designationCategory>Ferny_Props_Food</designationCategory>
+	</value>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerF"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerI"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerM"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerK"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerH"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerL"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerG"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerA"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerD"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerC"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerJ"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerB"]/designatorDropdown</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="DS_BurgerE"]/designatorDropdown</xpath>
+</Operation>
+
+</Patch>
